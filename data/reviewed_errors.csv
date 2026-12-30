@@ -1,0 +1,37 @@
+cifar_test_index,actual,predicted,confidence,human_tag,notes
+2370,airplane,automobile,0.3311329782009125,low_contrast,회색 동체가 띠 모양 배경에 겹침
+3847,airplane,ship,0.4554288983345032,background,활주로와 넓은 하늘이 큰 면적을 차지
+3211,airplane,ship,0.43718454241752625,low_light,기체와 배경이 모두 어두움
+7696,airplane,cat,0.4868868291378021,viewpoint,대각선 아래 방향에서 교차하는 날개
+2821,airplane,deer,0.640498161315918,low_light,기체가 어두운 실루엣
+2232,airplane,bird,0.2568945586681366,low_contrast,갈색 배경과 어두운 몸체의 경계가 흐림
+5327,airplane,deer,0.3803432583808899,blur,기체와 배경 경계가 흐릿함
+5462,airplane,deer,0.8092005252838135,viewpoint,기체 윗면의 사선 구도
+3164,airplane,bird,0.43845945596694946,background,작은 비행기 주변에 지형과 하늘이 넓음
+9459,airplane,automobile,0.3525714874267578,viewpoint,큰 날개가 프레임 한쪽을 채움
+2264,airplane,bird,0.33382484316825867,viewpoint,위쪽에서 본 짧고 넓은 날개
+5392,airplane,ship,0.3065555989742279,background,파란 배경의 가로 구조가 기체 주변에 겹침
+841,airplane,ship,0.6051413416862488,low_light,수평 띠 형태의 어두운 배경
+3070,airplane,deer,0.3188713788986206,background,분홍 하늘이 대부분을 차지
+4784,airplane,ship,0.685445249080658,viewpoint,위에서 본 밝은 기체와 어두운 배경
+9439,airplane,ship,0.5126856565475464,blur,기체 외곽이 흐릿함
+2958,airplane,deer,0.44214755296707153,low_contrast,청회색 동체와 배경이 비슷함
+8197,airplane,ship,0.5990583896636963,background,동체와 아래 배경이 수평으로 배치됨
+4909,airplane,bird,0.5898507833480835,viewpoint,원거리 사선 구도의 작은 실루엣
+6355,airplane,cat,0.2973577678203583,viewpoint,기체 일부를 가까이서 본 구도
+3097,airplane,horse,0.45385944843292236,background,기체 아래에 복잡한 지형
+5280,airplane,ship,0.2962946593761444,background,작은 기체 아래 전경이 복잡함
+6877,airplane,ship,0.48702770471572876,low_contrast,비슷한 색조의 활주로와 기체
+6069,airplane,ship,0.6393283605575562,viewpoint,기체가 기울어 보이는 사선 구도
+315,airplane,horse,0.3888980746269226,viewpoint,아래에서 본 좌우 대칭 실루엣
+3903,airplane,ship,0.48063626885414124,low_contrast,흑백 배경과 겹친 수평 날개
+1796,airplane,deer,0.4270836114883423,background,파란 배경이 넓고 기체가 작음
+8596,automobile,frog,0.4428006112575531,blur,무채색 사진에서 자동차 외곽이 흐릿함
+5214,automobile,truck,0.9037582278251648,class_similarity,옆에서 본 차체와 바퀴가 다른 차량 계열과 유사
+3091,automobile,ship,0.7436389327049255,background,주변 도로와 구조물이 자동차보다 큼
+7953,automobile,cat,0.44447967410087585,blur,어두운 뒷모습의 경계가 흐릿함
+9618,automobile,cat,0.6239970326423645,background,복잡한 시설물 배경과 차체가 겹침
+8283,automobile,ship,0.4006105959415436,low_light,어두운 배경에서 흰 차체 일부만 밝음
+6906,automobile,truck,0.43851712346076965,class_similarity,차체가 각지고 길게 보임
+4721,automobile,ship,0.6934381723403931,viewpoint,차체를 높은 각도에서 사선으로 촬영
+8527,automobile,frog,0.32380881905555725,blur,분홍 조명에서 바퀴와 차체 윤곽이 흐림
