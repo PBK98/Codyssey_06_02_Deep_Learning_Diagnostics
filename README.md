@@ -30,11 +30,11 @@ python -m src.forecast --csv local_data/weather.csv --value-column temp_max --ep
 | 분류 | Test 정확도 |
 |---|---:|
 | Scratch | 10.00% |
-| Linear probing | 64.63% |
+| Linear probing | 65.00% |
 | Fine-tuning | 62.50% |
 | Fine-tuning + 증강 | 61.75% |
 
-Linear probing의 최종 Train/Validation 손실은 .183/1.077입니다. Train 손실이 낮아도 Validation 격차가 커서 과적합 경향이 보입니다. 밝기와 좌우반전 증강을 적용한 fine-tuning은 이번 설정에서 개선되지 않았습니다.
+Linear probing의 최종 Train/Validation 손실은 0.556/1.079입니다. Train 손실이 낮아도 Validation 격차가 커서 과적합 경향이 보입니다. 밝기와 좌우반전 증강을 적용한 fine-tuning은 이번 설정에서 개선되지 않았습니다.
 
 시계열 실행은 공개 Seattle 날씨의 2012~2015 일별 최고기온을 사용했습니다.
 
@@ -45,11 +45,11 @@ Linear probing의 최종 Train/Validation 손실은 .183/1.077입니다. Train �
 | EMA(.3) | 2.575 | 3.245 | 16.14% |
 | GRU | 2.252 | 2.856 | 14.50% |
 
-GRU MAE는 Naive 대비 4.41%, SMA 대비 24.17%, EMA 대비 12.54% 감소했습니다. 정규화 GRU의 Validation 손실은 기본 GRU보다 높았습니다. Train/Validation 손실의 절대 수준과 데이터 구간 차이를 함께 확인해야 합니다.
+GRU MAE는 Naive 대비 4.41%, SMA 대비 24.17%, EMA 대비 12.54% 감소했습니다. Dropout 0.25와 weight decay 0.001을 함께 적용한 GRU의 Validation 손실은 기본 GRU보다 높았습니다. 두 요인의 개별 효과는 이 비교에서 식별할 수 없습니다. 섭씨 기온에서 MAPE는 0점 선택에 민감하므로 MAE와 RMSE를 주 지표로 해석했습니다. Train/Validation 손실의 절대 수준과 데이터 구간 차이를 함께 확인해야 합니다.
 
 [전이 손실](outputs/transfer_loss.png) · [시계열 손실](outputs/forecast_loss.png) · [예측과 실제](outputs/predictions.png) · [비교 그래프](outputs/baseline.png) · [오차 태깅](data/reviewed_errors.csv)
 
-원본 Test 이미지는 로컬에서 `outputs/gallery_*.png`로 재생성됩니다. 앞 3페이지에서 항공기와 자동차 오류 36건을 시각 판독했습니다. 태그별 건수는 구도 10, 배경 10, 저대비 5, 흐림 5, 어두운 조명 4, 유사 차종 2건입니다. 태그는 보이는 단서에 대한 가설입니다. 제출 전 직접 확인할 수 있도록 CIFAR Test 인덱스를 남겼습니다.
+원본 Test 이미지는 로컬에서 `outputs/gallery_*.png`로 재생성됩니다. 앞 3페이지에서 항공기와 자동차 오류 36건을 시각 판독했습니다. 태그별 건수는 구도 7, 배경 9, 저대비 7, 흐림 5, 어두운 조명 4, 유사 차종 4건입니다. 태그는 보이는 단서에 대한 가설입니다. 제출 전 직접 확인할 수 있도록 CIFAR Test 인덱스를 남겼습니다.
 
 ### 데이터 누수 점검
 

@@ -70,6 +70,7 @@ def fit(method, weights_path, data, epochs):
     model.classifier[-1] = nn.Linear(model.classifier[-1].in_features, 10)
     if method == 'probe':
         model.features.requires_grad_(False)
+        model.classifier[:-1].requires_grad_(False)
     optimizer = torch.optim.AdamW((p for p in model.parameters() if p.requires_grad),
                                   lr=.0004 if method.startswith('finetune') else .001)
     history, state, best = [], None, float('inf')
@@ -77,6 +78,7 @@ def fit(method, weights_path, data, epochs):
         model.train()
         if method == 'probe':
             model.features.eval()
+            model.classifier[:-1].eval()
         total = 0.
         for x, y in train:
             optimizer.zero_grad()
